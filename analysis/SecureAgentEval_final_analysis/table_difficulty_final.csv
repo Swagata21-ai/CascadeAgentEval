@@ -1,0 +1,4 @@
+Difficulty,Number of Tasks,Single-Agent Pass@1,Multi-Agent Pass@1,Difference
+easy,10,53.33,50.0,-3.33
+medium,10,53.33,50.0,-3.33
+hard,10,53.33,50.0,-3.33

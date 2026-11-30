@@ -1,0 +1,4 @@
+difficulty,tasks,single_agent_passed,single_agent_pass_rate,multi_agent_passed,multi_agent_pass_rate,status
+easy,10,,,,,Task-level pass/fail source not present in frozen JSON
+medium,10,,,,,Task-level pass/fail source not present in frozen JSON
+hard,10,,,,,Task-level pass/fail source not present in frozen JSON

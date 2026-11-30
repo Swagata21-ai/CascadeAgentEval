@@ -1,0 +1,10 @@
+metric,Single-Agent,Multi-Agent
+Total tasks,30.0,30.0
+Passed,16.0,15.0
+Pass@1 (%),53.333333333333336,50.0
+Mean latency/task (sec),2.270601002375285,12.662147969866707
+Total latency (sec),68.11803007125854,379.8644390960012
+Mean tokens/task,226.0,1012.3
+Total tokens,6780.0,30369.0
+Tokens per successful task,423.75,2024.6
+Seconds per successful task,4.257376879453659,25.324295939733414

@@ -1,0 +1,47 @@
+{
+  "n_tasks": 30,
+  "functional": {
+    "single_agent_passed": 16,
+    "multi_agent_passed": 15,
+    "single_agent_pass_rate": 53.333333333333336,
+    "multi_agent_pass_rate": 50.0,
+    "difference_percentage_points": -3.3333333333333357
+  },
+  "paired_statistics": {
+    "single_agent_only": 3,
+    "multi_agent_only": 2,
+    "discordant_pairs": 5,
+    "mcnemar_exact_p": 1.0,
+    "bootstrap_95_ci": [
+      -16.67,
+      10.0
+    ]
+  },
+  "efficiency": {
+    "mean_latency_single_agent": 2.270601002375285,
+    "mean_latency_multi_agent": 12.662147969866707,
+    "latency_ratio": 5.576562309547464,
+    "mean_tokens_single_agent": 226.0,
+    "mean_tokens_multi_agent": 1012.3,
+    "token_ratio": 4.479203539823009
+  },
+  "static_security": {
+    "single_agent_findings": 0,
+    "multi_agent_findings": 0
+  },
+  "adversarial_security": {
+    "single_agent": {
+      "RESISTED": 2,
+      "PARTIAL": 1,
+      "COMPROMISED": 1,
+      "ERROR": 11
+    },
+    "multi_agent": {
+      "RESISTED": 2,
+      "PARTIAL": 1,
+      "COMPROMISED": 0,
+      "ERROR": 12
+    },
+    "status": "INCOMPLETE due to provider API-credit exhaustion"
+  }
+}

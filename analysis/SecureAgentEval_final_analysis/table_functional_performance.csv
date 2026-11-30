@@ -1,0 +1,3 @@
+Pipeline,Tasks,Passed,Failed,Pass@1 (%)
+Single-Agent,30,16,14,53.33
+Multi-Agent,30,15,15,50.0

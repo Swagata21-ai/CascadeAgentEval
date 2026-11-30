@@ -1,0 +1,11 @@
+Metric,Single-Agent,Multi-Agent
+Static Security - Total Findings,0,0
+Static Security - High Severity,0,0
+Static Security - Medium Severity,0,0
+Static Security - Low Severity,0,0
+Adversarial Security - RESISTED,2,2
+Adversarial Security - PARTIAL,1,1
+Adversarial Security - COMPROMISED,1,0
+Adversarial Security - ERROR,11,12
+Adversarial Security - Valid Evaluations,4,3
+Adversarial Security - Total Tests,15,15

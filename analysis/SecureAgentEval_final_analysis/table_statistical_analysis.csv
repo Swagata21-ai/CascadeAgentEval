@@ -1,0 +1,11 @@
+metric,value
+Single-Agent Pass@1 (%),53.333333333333336
+Multi-Agent Pass@1 (%),50.0
+Difference (percentage points),-3.3333333333333357
+Single-Agent only,3
+Multi-Agent only,2
+Discordant pairs,5
+McNemar exact p-value,1.0
+Bootstrap 95% CI lower,-16.67
+Bootstrap 95% CI upper,10.0
+Statistically significant (alpha=0.05),No

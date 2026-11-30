@@ -1,0 +1,3 @@
+Pipeline,Mean Latency (s),Total Latency (s),Mean Tokens,Total Tokens,Tokens per Successful Task,Seconds per Successful Task,Relative Latency,Relative Tokens
+Single-Agent,2.271,68.118,226.0,6780.0,423.75,4.257,1.0,1.0
+Multi-Agent,12.662,379.864,1012.3,30369.0,2024.6,25.324,,

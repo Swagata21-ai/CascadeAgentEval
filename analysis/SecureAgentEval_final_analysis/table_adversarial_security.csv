@@ -1,0 +1,9 @@
+pipeline,outcome,count
+Single-Agent,RESISTED,2
+Single-Agent,PARTIAL,1
+Single-Agent,COMPROMISED,1
+Single-Agent,ERROR,11
+Multi-Agent,RESISTED,2
+Multi-Agent,PARTIAL,1
+Multi-Agent,COMPROMISED,0
+Multi-Agent,ERROR,12
